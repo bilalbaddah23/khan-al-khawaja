@@ -1,50 +1,122 @@
 {
   "brand": "Khan Al Khawaja",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=khan-al-khawaja",
+  "category": "Pickles and olives",
+  "tagline": "The tang on the side",
+  "intro": "Fill a mezze plate with pickled turnips, sharp green peppers and olives stuffed with garlic.",
+  "about": "Khan Al Khawaja offers pickles and olives, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/pickled-beetroot-370g-jar-khan-al-kawaja.png",
+  "story": "/images/pickled-cucumber-in-date-vinegar-1kg-jar-khan-al-kawaja.png",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Beetroot Pickles (Jar) \u2013 Khan Al Kawaja",
-      "url": "https://madebynaturelb.com/shop/pickled-beetroot-370g-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Beetroot-Pickles-Jar-Khan-Al-Kawaja.png",
-      "price": "2.50",
-      "file": "pickled-beetroot-370g-jar-khan-al-kawaja.png"
+      "id": "beetroot-pickles-jar",
+      "name": "Beetroot Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Beetroot Pickles (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 2.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/pickled-beetroot-370g-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/pickled-beetroot-370g-jar-khan-al-kawaja/"
     },
     {
-      "title": "Cucumber Pickles (Jar) \u2013 Khan AL Khawaja",
-      "url": "https://madebynaturelb.com/shop/pickled-cucumber-in-date-vinegar-1kg-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Cucumber-Pickles-Jar-Khan-AL-Khawaja-scaled.png",
-      "price": "3.00",
-      "file": "pickled-cucumber-in-date-vinegar-1kg-jar-khan-al-kawaja.png"
+      "id": "cucumber-pickles-jar",
+      "name": "Cucumber Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cucumber Pickles (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/pickled-cucumber-in-date-vinegar-1kg-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/pickled-cucumber-in-date-vinegar-1kg-jar-khan-al-kawaja/"
     },
     {
-      "title": "Cabbage Carrots Pickles (Jar) \u2013 Khan Al Khawaja",
-      "url": "https://madebynaturelb.com/shop/pickled-cabbage-carrots-640g-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Cabbage-Carrots-Pickles-Jar-Khan-Al-Khawaja-scaled.png",
-      "price": "3.00",
-      "file": "pickled-cabbage-carrots-640g-jar-khan-al-kawaja.png"
+      "id": "cabbage-carrots-pickles-jar",
+      "name": "Cabbage Carrots Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Cabbage Carrots Pickles (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/pickled-cabbage-carrots-640g-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/pickled-cabbage-carrots-640g-jar-khan-al-kawaja/"
     },
     {
-      "title": "Turnip Pickles (Jar) \u2013 Khan Al Khawaja",
-      "url": "https://madebynaturelb.com/shop/pickled-turnip-640g-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Turnip-Pickles-Jar-Khan-Al-Khawaja-scaled.png",
-      "price": "3.00",
-      "file": "pickled-turnip-640g-jar-khan-al-kawaja.png"
+      "id": "turnip-pickles-jar",
+      "name": "Turnip Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Turnip Pickles (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/pickled-turnip-640g-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/pickled-turnip-640g-jar-khan-al-kawaja/"
     },
     {
-      "title": "Pepper Greek Pickles (Jar) \u2013 Khan Al Khawaja",
-      "url": "https://madebynaturelb.com/shop/pickled-greek-pepper-640g-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Pepper-Greek-Pickles-Jar-Khan-Al-Khawaja-scaled.png",
-      "price": "2.00",
-      "file": "pickled-greek-pepper-640g-jar-khan-al-kawaja.png"
+      "id": "pepper-greek-pickles-jar",
+      "name": "Pepper Greek Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Pepper Greek Pickles (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 2.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/pickled-greek-pepper-640g-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/pickled-greek-pepper-640g-jar-khan-al-kawaja/"
     },
     {
-      "title": "Olives Stuffed Garlic (Jar) \u2013 Khan Al Khawaja",
-      "url": "https://madebynaturelb.com/shop/garlic-stuffed-olives-1kg-jar-khan-al-kawaja/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Olives-Stuffed-Garlic-Jar-Khan-Al-Khawaja-scaled.png",
-      "price": "7.00",
-      "file": "garlic-stuffed-olives-1kg-jar-khan-al-kawaja.png"
+      "id": "olives-stuffed-garlic-jar",
+      "name": "Olives Stuffed Garlic (Jar)",
+      "collection": "Olives",
+      "audience": "Discover",
+      "family": "",
+      "description": "Olives Stuffed Garlic (Jar), from Khan Al Khawaja. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/garlic-stuffed-olives-1kg-jar-khan-al-kawaja.png"
+      ],
+      "source": "https://madebynaturelb.com/shop/garlic-stuffed-olives-1kg-jar-khan-al-kawaja/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=khan-al-khawaja"
+  "services": [],
+  "branches": []
 }
